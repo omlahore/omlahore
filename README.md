@@ -29,7 +29,7 @@ I'm available for work, both full-time roles and freelance projects: macOS apps,
 
 <a href="https://github.com/omlahore/RemoveMacAI"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omlahore/RemoveMacAI/main/docs/screens/overview-dark.webp" />
-  <img src="https://raw.githubusercontent.com/omlahore/RemoveMacAI/main/docs/screens/overview-light.webp" width="85%" alt="RemoveMacAI app on macOS 26" />
+  <img src="https://raw.githubusercontent.com/omlahore/RemoveMacAI/main/docs/screens/app-light.webp" width="85%" alt="RemoveMacAI app on macOS 26" />
 </picture></a>
 
 <sub>RemoveMacAI 1.1 on macOS 26. <a href="https://omlahore.github.io/RemoveMacAI/">Website</a> · <a href="https://github.com/omlahore/RemoveMacAI/releases/latest">Download</a></sub>
