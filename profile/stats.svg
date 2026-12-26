@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Om Lahore&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Commits  : 1325, Total PRs: 248, Total PRs Merged: 163, Total PRs Reviewed: 87, Contributed to (last year): 76</desc>
+        <desc id="descId">Total Commits  : 1337, Total PRs: 248, Total PRs Merged: 163, Total PRs Reviewed: 87, Contributed to (last year): 76</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 21.139471928806433;
+        stroke-dashoffset: 20.970294683355064;
       }
     }
   
